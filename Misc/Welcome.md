@@ -1,0 +1,3 @@
+# Welcome
+it's here bruh -_-
+https://discord.com/channels/916568950375059476/916692484644569098/1583816173198377064
